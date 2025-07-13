@@ -1,5 +1,5 @@
 # conduct and inquiry
 
-Inquiry question
+### Inquiry question
 
-Inquiry Theme
+### Inquiry Theme
