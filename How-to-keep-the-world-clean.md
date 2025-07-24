@@ -2,13 +2,21 @@ my idea for a program is to teach kids how to keep the world clean, the program 
 
 research
 according to my research To keep the world clean, individuals can adopt sustainable practices like reducing waste, recycling, and conserving resources, focus on reducing, reusing, and recycling, conserving resources like water and energy, and minimizing waste generation through conscious consumption. 
+
 -Minimize the amount of waste you produce by using fewer disposable items and opting for reusable alternatives.
+
 -Properly sort and recycle materials like paper, plastic, metal, and glass to conserve resources and reduce landfill waste. 
+
 -Take shorter showers, fix leaks, and use water-efficient appliances to conserve water. 
+
 -Turn off lights and electronics when not in use, use energy-efficient appliances, and consider renewable energy sources. 
+
 -Compost food scraps and yard waste to reduce landfill waste and create nutrient-rich soil for your garden. 
+
 -Say no to plastic bags, straws, and water bottles and opt for reusable alternatives. 
--Buy products with minimal packaging, choose items made from sustainable materials, and support businesses that prioritize sustainability. 
+
+-Buy products with minimal packaging, choose items made from sustainable materials, and support businesses that prioritize sustainability.
+ 
 
 source
 https://www.google.com/search?q=how+to+keep+the+world+clean&rlz=1C1GCEA_enNZ1171NZ1172&oq=how+&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7Mg0IARAuGNQCGLEDGIAEMgYIAhBFGDsyBggDEEUYOzIGCAQQRRg7MgYIBRBFGDsyBggGEEUYPDIGCAcQRRg80gEIMjYzOGowajeoAgCwAgA&sourceid=chrome&ie=UTF-8
