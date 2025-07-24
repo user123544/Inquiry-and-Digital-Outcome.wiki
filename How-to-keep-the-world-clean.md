@@ -19,7 +19,7 @@ according to my research To keep the world clean, individuals can adopt sustaina
  
 -Participate in cleanups: Volunteer for local park or beach cleanups to remove litter and debris. 
 
--Plant trees: Trees help clean the air and provide habitats for wildlife. 
+-Plant trees: Trees help clean the air and provide habitats for wildlife.
 
 source
 
